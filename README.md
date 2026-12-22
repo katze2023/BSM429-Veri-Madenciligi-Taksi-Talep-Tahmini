@@ -127,8 +127,7 @@ Kullanılan başlıca kütüphaneler: `pandas`, `numpy`, `scikit-learn`, `imbala
 
 ## Kim neyi yaptı?
 
-Proje iki kişilik bir grup çalışmasıdır. Her adımı bir üye yürüttü ve sunumda da o adımı o üye anlattı.
-Kaynak: raporun "Kapanış Notları · İş bölümü" bölümü ve Karar Günlüğü D-95.
+Proje iki kişilik bir grup çalışmasıdır. Aşağıda her üyenin yaptığı adımlar var.
 
 ### Fatih Kaya · [@katze2023](https://github.com/katze2023)
 
@@ -136,6 +135,9 @@ Kaynak: raporun "Kapanış Notları · İş bölümü" bölümü ve Karar Günl�
 - **Adım 2 · Veri anlayışı:** veri setinin incelenmesi ve hedefin (bölge × saat biniş sayısı) türetilmesi
 - **Adım 3 · Ön işleme:** veri temizliği, filtreler ve sızıntısız zaman sıralı bölme
 - **Adım 5 (model kısmı) · Modeller:** öznitelikler, regresyon ve sınıflandırma modelleri, ek denemeler
+- **Adım 6 · Değerlendirme:** taban modellerle karşılaştırma, başarı hükmü (D-26) ve bölgesel eşitlik analizi
+- **Adım 7 · Kümeleme:** bölgelerin saatlik talep profillerine göre kümelenmesi
+- **Adım 8 · Anomali tespiti:** şehir geneli saatlik seride olağan dışı saatlerin bulunması
 
 ### Abdullah Sait Avcı · [@AbdullahSaitAvci](https://github.com/AbdullahSaitAvci)
 
@@ -143,9 +145,6 @@ Kaynak: raporun "Kapanış Notları · İş bölümü" bölümü ve Karar Günl�
   ve Power BI sayılarının Colab çıktılarıyla karşılaştırılması (44 sayının 44'ü aynı)
 - **Adım 4 · OLAP küpü:** küp tasarımı, yıldız şeması ve beş OLAP işlemi (roll-up, drill-down, slice, dice, pivot)
 - **Adım 5 (kural kısmı) · Açıklanabilir model:** sunum ağacı ve EĞER–İSE kuralları
-- **Adım 6 · Değerlendirme:** taban modellerle karşılaştırma, başarı hükmü (D-26) ve bölgesel eşitlik analizi
-- **Adım 7 · Kümeleme:** bölgelerin saatlik talep profillerine göre kümelenmesi
-- **Adım 8 · Anomali tespiti:** şehir geneli saatlik seride olağan dışı saatlerin bulunması
 - **Adım 9 · Etik ve mahremiyet:** düşük talepli bölgelerin durumu, öneriler ve mahremiyet
 - **Adım 10 · Sınırlar ve teslim:** projenin "neye güvenmiyoruz" bölümü ve teslim paketinin hazırlanması
 
@@ -155,7 +154,7 @@ Kaynak: raporun "Kapanış Notları · İş bölümü" bölümü ve Karar Günl�
 | Adım 4 · OLAP küpü, yıldız şeması ve **Power BI** | Abdullah Sait Avcı |
 | Adım 5 (model kısmı) · Öznitelikler, zaman sıralı bölme, regresyon ve sınıflandırma modelleri | Fatih Kaya |
 | Adım 5 (kural kısmı) · Açıklanabilir model (sunum ağacı ve EĞER–İSE kuralları) | Abdullah Sait Avcı |
-| Adım 6–8 · Değerlendirme, bölge kümelemesi ve anomali tespiti | Abdullah Sait Avcı |
+| Adım 6–8 · Değerlendirme, bölge kümelemesi ve anomali tespiti | Fatih Kaya |
 | Adım 9–10 · Etik, sınırlar, **Power BI raporu** ve teslim | Abdullah Sait Avcı |
 
 ## Yapay zekâ kullanımı
