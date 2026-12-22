@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Ham veri (defter NYC TLC'den indirir; depoda tutulmaz)
+*.parquet
+taxi_zone_lookup.csv
+
+# Power BI geçici dosyaları
+*.pbix.bak
+~$*
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
+desktop.ini

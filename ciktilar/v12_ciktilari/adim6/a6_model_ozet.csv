@@ -1,0 +1,150 @@
+﻿gorev,yontem,kume,olcut,deger,ss
+reg,B1 · geçen saatin talebi,egitim,MAE,4.124748378438828,
+reg,B1 · geçen saatin talebi,cv,MAE,4.142363751584284,0.34730544217258275
+reg,B1 · geçen saatin talebi,R,MAE,4.213403041825095,0.18462340235643224
+reg,B1 · geçen saatin talebi,test,MAE,4.29990494296578,
+reg,B1 · geçen saatin talebi,test,RMSE,14.678113537499826,
+reg,B1 · geçen saatin talebi,test,isaretli_hata,0.011520007242440702,
+reg,B1 · geçen saatin talebi,test,R2,0.913395712060329,
+reg,B1 · geçen saatin talebi,test,B1_MAE_fark_yuzde,0.0,
+reg,B2a · ortalamayı tahmin et (genel),egitim,MAE,24.500463233389677,
+reg,B2a · ortalamayı tahmin et (genel),cv,MAE,24.48406957586976,1.5289558038906597
+reg,B2a · ortalamayı tahmin et (genel),test,MAE,25.076580564698034,
+reg,B2a · ortalamayı tahmin et (genel),test,RMSE,49.88121993905653,
+reg,B2a · ortalamayı tahmin et (genel),test,isaretli_hata,-0.6468671118637567,
+reg,B2a · ortalamayı tahmin et (genel),test,R2,-0.0001682011854502452,
+reg,B2a · ortalamayı tahmin et (genel),test,B1_MAE_fark_yuzde,483.18918434978065,
+reg,B2b · bölge eğitim ortalaması,egitim,MAE,9.599113495394432,
+reg,B2b · bölge eğitim ortalaması,cv,MAE,9.741645204593556,0.9865386394642875
+reg,B2b · bölge eğitim ortalaması,test,MAE,9.8757184749692,
+reg,B2b · bölge eğitim ortalaması,test,RMSE,31.554814913267908,
+reg,B2b · bölge eğitim ortalaması,test,isaretli_hata,-0.6468671118637568,
+reg,B2b · bölge eğitim ortalaması,test,R2,0.5997510658062516,
+reg,B2b · bölge eğitim ortalaması,test,B1_MAE_fark_yuzde,129.67294872703874,
+reg,B3 · geçen haftanın aynı saati,egitim,MAE,4.322439051666294,
+reg,B3 · geçen haftanın aynı saati,cv,MAE,3.7303548795944237,0.46294147389866086
+reg,B3 · geçen haftanın aynı saati,R,MAE,3.638272778481904,0.23199046027945083
+reg,B3 · geçen haftanın aynı saati,test,MAE,2.9393898243708128,
+reg,B3 · geçen haftanın aynı saati,test,RMSE,10.205945589049971,
+reg,B3 · geçen haftanın aynı saati,test,isaretli_hata,-0.3845283360492486,
+reg,B3 · geçen haftanın aynı saati,test,R2,0.9581297641572607,
+reg,B3 · geçen haftanın aynı saati,test,B1_MAE_fark_yuzde,-31.640585934827133,
+reg,MA3 · hareketli ortalama modeli (3 sa),egitim,MAE,5.753379805661174,
+reg,MA3 · hareketli ortalama modeli (3 sa),cv,MAE,5.784801436417406,0.5370092739758369
+reg,MA3 · hareketli ortalama modeli (3 sa),test,MAE,6.09365381133442,
+reg,MA3 · hareketli ortalama modeli (3 sa),test,RMSE,21.1078613318981,
+reg,MA3 · hareketli ortalama modeli (3 sa),test,isaretli_hata,0.012221618685496982,
+reg,MA3 · hareketli ortalama modeli (3 sa),test,R2,0.8209033861933555,
+reg,MA3 · hareketli ortalama modeli (3 sa),test,B1_MAE_fark_yuzde,41.7160121481996,
+reg,MA24 · hareketli ortalama modeli (24 sa),egitim,MAE,9.445191154725515,
+reg,MA24 · hareketli ortalama modeli (24 sa),cv,MAE,9.533522127165186,0.8480496279479385
+reg,MA24 · hareketli ortalama modeli (24 sa),test,MAE,9.805218895226023,
+reg,MA24 · hareketli ortalama modeli (24 sa),test,RMSE,30.969596779262876,
+reg,MA24 · hareketli ortalama modeli (24 sa),test,isaretli_hata,0.04337071488925101,
+reg,MA24 · hareketli ortalama modeli (24 sa),test,R2,0.6144594951618808,
+reg,MA24 · hareketli ortalama modeli (24 sa),test,B1_MAE_fark_yuzde,128.0333873721184,
+reg,V2 lag modeli · regresyon ağacı,egitim,MAE,2.9493763328035234,
+reg,V2 lag modeli · regresyon ağacı,cv,MAE,3.2834533737766285,0.20024912011405527
+reg,V2 lag modeli · regresyon ağacı,test,MAE,3.025122256894052,
+reg,V2 lag modeli · regresyon ağacı,test,RMSE,10.630099032465354,
+reg,V2 lag modeli · regresyon ağacı,test,isaretli_hata,-0.21447945310814817,
+reg,V2 lag modeli · regresyon ağacı,test,R2,0.9545772388061071,
+reg,V2 lag modeli · regresyon ağacı,test,B1_MAE_fark_yuzde,-29.646764358294632,
+reg,V2 lag modeli · regresyon ormanı,egitim,MAE,2.127394598548264,
+reg,V2 lag modeli · regresyon ormanı,cv,MAE,2.9104641857690203,0.22639998736625164
+reg,V2 lag modeli · regresyon ormanı,test,MAE,2.6658973110173716,
+reg,V2 lag modeli · regresyon ormanı,test,RMSE,9.166689967701837,
+reg,V2 lag modeli · regresyon ormanı,test,isaretli_hata,-0.35779115832924435,
+reg,V2 lag modeli · regresyon ormanı,test,R2,0.9662227727335564,
+reg,V2 lag modeli · regresyon ormanı,test,B1_MAE_fark_yuzde,-38.00101754857357,
+reg,V1 MA'sız model · regresyon ağacı,egitim,MAE,2.9300818413161545,
+reg,V1 MA'sız model · regresyon ağacı,cv,MAE,3.276954612398609,0.20494762071624453
+reg,V1 MA'sız model · regresyon ağacı,test,MAE,3.0199388914945793,
+reg,V1 MA'sız model · regresyon ağacı,test,RMSE,10.662072963460739,
+reg,V1 MA'sız model · regresyon ağacı,test,isaretli_hata,-0.21414059693990392,
+reg,V1 MA'sız model · regresyon ağacı,test,R2,0.9543035765462905,
+reg,V1 MA'sız model · regresyon ağacı,test,B1_MAE_fark_yuzde,-29.767310404503213,
+reg,V1 MA'sız model · regresyon ormanı,egitim,MAE,2.033807214540737,
+reg,V1 MA'sız model · regresyon ormanı,cv,MAE,2.8870101049030703,0.20160472639654017
+reg,V1 MA'sız model · regresyon ormanı,test,MAE,2.642144203203833,
+reg,V1 MA'sız model · regresyon ormanı,test,RMSE,9.102314990630218,
+reg,V1 MA'sız model · regresyon ormanı,test,isaretli_hata,-0.3971139537631085,
+reg,V1 MA'sız model · regresyon ormanı,test,R2,0.9666955220296686,
+reg,V1 MA'sız model · regresyon ormanı,test,B1_MAE_fark_yuzde,-38.55342761643789,
+reg,Duyarlılık profili · regresyon ağacı,egitim,MAE,3.0163857541727275,
+reg,Duyarlılık profili · regresyon ağacı,cv,MAE,3.338778560500644,0.15833652858207628
+reg,Duyarlılık profili · regresyon ağacı,test,MAE,3.291587539259394,
+reg,Duyarlılık profili · regresyon ağacı,test,RMSE,12.013430801240569,
+reg,Duyarlılık profili · regresyon ağacı,test,isaretli_hata,-0.5516404975981946,
+reg,Duyarlılık profili · regresyon ağacı,test,R2,0.9419859730809135,
+reg,Duyarlılık profili · regresyon ağacı,test,B1_MAE_fark_yuzde,-23.449760333792813,
+reg,Duyarlılık profili · regresyon ormanı,egitim,MAE,2.13702602507597,
+reg,Duyarlılık profili · regresyon ormanı,cv,MAE,2.954790416351381,0.21068141384468117
+reg,Duyarlılık profili · regresyon ormanı,test,MAE,2.875542306920702,
+reg,Duyarlılık profili · regresyon ormanı,test,RMSE,10.273864235740604,
+reg,Duyarlılık profili · regresyon ormanı,test,isaretli_hata,-0.6178160924038133,
+reg,Duyarlılık profili · regresyon ormanı,test,R2,0.9575706327947896,
+reg,Duyarlılık profili · regresyon ormanı,test,B1_MAE_fark_yuzde,-33.1254447467541,
+reg,"Regresyon ağacı (ana, açıklanabilir)",egitim,MAE,2.9204467860997516,
+reg,"Regresyon ağacı (ana, açıklanabilir)",cv,MAE,3.2970605964994575,0.23543142500665729
+reg,"Regresyon ağacı (ana, açıklanabilir)",R,MAE,3.3129734011243213,0.1683454315304707
+reg,"Regresyon ağacı (ana, açıklanabilir)",test,MAE,3.0302768587347875,
+reg,"Regresyon ağacı (ana, açıklanabilir)",test,RMSE,10.686892463064142,
+reg,"Regresyon ağacı (ana, açıklanabilir)",test,isaretli_hata,-0.21459464636293266,
+reg,"Regresyon ağacı (ana, açıklanabilir)",test,R2,0.954090581861936,
+reg,"Regresyon ağacı (ana, açıklanabilir)",test,B1_MAE_fark_yuzde,-29.526887246844343,
+reg,"Regresyon ormanı (ana, birincil D-150)",egitim,MAE,1.957207077710226,
+reg,"Regresyon ormanı (ana, birincil D-150)",cv,MAE,2.894210749749935,0.20504478272558363
+reg,"Regresyon ormanı (ana, birincil D-150)",R,MAE,2.9187002288908146,0.15861878032809357
+reg,"Regresyon ormanı (ana, birincil D-150)",test,MAE,2.644674678395903,
+reg,"Regresyon ormanı (ana, birincil D-150)",test,RMSE,9.10008275212564,
+reg,"Regresyon ormanı (ana, birincil D-150)",test,isaretli_hata,-0.3650656697969405,
+reg,"Regresyon ormanı (ana, birincil D-150)",test,R2,0.9667118551102588,
+reg,"Regresyon ormanı (ana, birincil D-150)",test,B1_MAE_fark_yuzde,-38.494578055211896,
+sin,Hepsi çoğunluk (= 0),egitim,F2,0.0,
+sin,Hepsi çoğunluk (= 0),cv,F2,0.0,0.0
+sin,Hepsi çoğunluk (= 0),test,F2,0.0,
+sin,Hepsi çoğunluk (= 0),test,duyarlilik,0.0,
+sin,Hepsi çoğunluk (= 0),test,kesinlik,0.0,
+sin,Hepsi çoğunluk (= 0),test,MCC,0.0,
+sin,Kalıcılık (geçen saat yoğun),egitim,F2,0.47748634858114763,
+sin,Kalıcılık (geçen saat yoğun),cv,F2,0.4743297029115439,0.07412564903194475
+sin,Kalıcılık (geçen saat yoğun),R,F2,0.49640448242334717,0.03373218595144256
+sin,Kalıcılık (geçen saat yoğun),test,F2,0.5021753406665572,
+sin,Kalıcılık (geçen saat yoğun),test,duyarlilik,0.5022577996715928,
+sin,Kalıcılık (geçen saat yoğun),test,kesinlik,0.5018457752255947,
+sin,Kalıcılık (geçen saat yoğun),test,MCC,0.44031174616688146,
+sin,"Hepsi yoğun (= 1, referans)",egitim,F2,0.36756578947368423,
+sin,"Hepsi yoğun (= 1, referans)",cv,F2,0.3647941511168746,0.07307050780689861
+sin,"Hepsi yoğun (= 1, referans)",test,F2,0.38258575197889183,
+sin,"Hepsi yoğun (= 1, referans)",test,duyarlilik,1.0,
+sin,"Hepsi yoğun (= 1, referans)",test,kesinlik,0.11026615969581749,
+sin,"Hepsi yoğun (= 1, referans)",test,MCC,0.0,
+sin,"Sınıflandırma ağacı (ana, açıklanabilir)",egitim,F2,0.6350038635610995,
+sin,"Sınıflandırma ağacı (ana, açıklanabilir)",cv,F2,0.6172283643724867,0.0852196141000644
+sin,"Sınıflandırma ağacı (ana, açıklanabilir)",R,F2,0.6409731474567004,0.02737770013668966
+sin,"Sınıflandırma ağacı (ana, açıklanabilir)",test,F2,0.6424058793192368,
+sin,"Sınıflandırma ağacı (ana, açıklanabilir)",test,duyarlilik,0.8181444991789819,
+sin,"Sınıflandırma ağacı (ana, açıklanabilir)",test,kesinlik,0.34552704576976423,
+sin,"Sınıflandırma ağacı (ana, açıklanabilir)",test,MCC,0.44647575673257256,
+sin,"Sınıflandırma ağacı (ana, açıklanabilir)",test,PR_AUC_aktif,0.5177463421408979,
+sin,"Sınıflandırma ağacı (ana, açıklanabilir)",test,ROC_AUC_aktif,0.8592331890907074,
+sin,"Sınıflandırma ormanı (ana, birincil D-150)",egitim,F2,0.7313666809177711,
+sin,"Sınıflandırma ormanı (ana, birincil D-150)",cv,F2,0.6416252919902936,0.07768806565722093
+sin,"Sınıflandırma ormanı (ana, birincil D-150)",R,F2,0.6639981199836201,0.02366761771280414
+sin,"Sınıflandırma ormanı (ana, birincil D-150)",test,F2,0.6768114514593387,
+sin,"Sınıflandırma ormanı (ana, birincil D-150)",test,duyarlilik,0.8462643678160919,
+sin,"Sınıflandırma ormanı (ana, birincil D-150)",test,kesinlik,0.3758089508704767,
+sin,"Sınıflandırma ormanı (ana, birincil D-150)",test,MCC,0.4872506100328775,
+sin,"Sınıflandırma ormanı (ana, birincil D-150)",test,PR_AUC_aktif,0.6603374042016248,
+sin,"Sınıflandırma ormanı (ana, birincil D-150)",test,ROC_AUC_aktif,0.8919032694024012,
+sin,Sunum ağacı (asıl model değil),egitim,F2,0.601148904726718,
+sin,Sunum ağacı (asıl model değil),cv,F2,0.5930420658764457,0.08251898278919668
+sin,Sunum ağacı (asıl model değil),test,F2,0.6120522077200777,
+sin,Sunum ağacı (asıl model değil),test,duyarlilik,0.9047619047619048,
+sin,Sunum ağacı (asıl model değil),test,kesinlik,0.26679578743493526,
+sin,Sunum ağacı (asıl model değil),test,MCC,0.3862201192923312,
+sin,Sunum ağacı (asıl model değil),test,PR_AUC_aktif,0.4677704531327671,
+sin,Sunum ağacı (asıl model değil),test,ROC_AUC_aktif,0.8366219272084613,
+sin,SMOTE denemesi (yalnız CV),cv,F2,0.6031465776400973,0.078426860924894
+sin,"Q0,90 duyarlılık satırı (yalnız CV, ayrı hedef)",cv,F2,0.44856985928567583,0.08612198629136171

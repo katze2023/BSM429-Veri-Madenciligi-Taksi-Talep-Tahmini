@@ -1,0 +1,264 @@
+﻿bolge,bolge_adi,bolge_etiketi,ilce,hizmet_bolgesi,hacim_katmani
+1,Newark Airport,001 · Newark Airport,EWR,EWR,orta
+2,Jamaica Bay,002 · Jamaica Bay,Queens,Boro Zone,dusuk
+3,Allerton/Pelham Gardens,003 · Allerton/Pelham Gardens,Bronx,Boro Zone,dusuk
+4,Alphabet City,004 · Alphabet City,Manhattan,Yellow Zone,orta
+5,Arden Heights,005 · Arden Heights,Staten Island,Boro Zone,dusuk
+6,Arrochar/Fort Wadsworth,006 · Arrochar/Fort Wadsworth,Staten Island,Boro Zone,dusuk
+7,Astoria,007 · Astoria,Queens,Boro Zone,orta
+8,Astoria Park,008 · Astoria Park,Queens,Boro Zone,dusuk
+9,Auburndale,009 · Auburndale,Queens,Boro Zone,dusuk
+10,Baisley Park,010 · Baisley Park,Queens,Boro Zone,orta
+11,Bath Beach,011 · Bath Beach,Brooklyn,Boro Zone,dusuk
+12,Battery Park,012 · Battery Park,Manhattan,Yellow Zone,orta
+13,Battery Park City,013 · Battery Park City,Manhattan,Yellow Zone,orta
+14,Bay Ridge,014 · Bay Ridge,Brooklyn,Boro Zone,orta
+15,Bay Terrace/Fort Totten,015 · Bay Terrace/Fort Totten,Queens,Boro Zone,dusuk
+16,Bayside,016 · Bayside,Queens,Boro Zone,dusuk
+17,Bedford,017 · Bedford,Brooklyn,Boro Zone,orta
+18,Bedford Park,018 · Bedford Park,Bronx,Boro Zone,orta
+19,Bellerose,019 · Bellerose,Queens,Boro Zone,dusuk
+20,Belmont,020 · Belmont,Bronx,Boro Zone,orta
+21,Bensonhurst East,021 · Bensonhurst East,Brooklyn,Boro Zone,orta
+22,Bensonhurst West,022 · Bensonhurst West,Brooklyn,Boro Zone,orta
+23,Bloomfield/Emerson Hill,023 · Bloomfield/Emerson Hill,Staten Island,Boro Zone,dusuk
+24,Bloomingdale,024 · Bloomingdale,Manhattan,Yellow Zone,orta
+25,Boerum Hill,025 · Boerum Hill,Brooklyn,Boro Zone,orta
+26,Borough Park,026 · Borough Park,Brooklyn,Boro Zone,orta
+27,Breezy Point/Fort Tilden/Riis Beach,027 · Breezy Point/Fort Tilden/Riis Beach,Queens,Boro Zone,dusuk
+28,Briarwood/Jamaica Hills,028 · Briarwood/Jamaica Hills,Queens,Boro Zone,orta
+29,Brighton Beach,029 · Brighton Beach,Brooklyn,Boro Zone,orta
+30,Broad Channel,030 · Broad Channel,Queens,Boro Zone,dusuk
+31,Bronx Park,031 · Bronx Park,Bronx,Boro Zone,dusuk
+32,Bronxdale,032 · Bronxdale,Bronx,Boro Zone,orta
+33,Brooklyn Heights,033 · Brooklyn Heights,Brooklyn,Boro Zone,orta
+34,Brooklyn Navy Yard,034 · Brooklyn Navy Yard,Brooklyn,Boro Zone,dusuk
+35,Brownsville,035 · Brownsville,Brooklyn,Boro Zone,orta
+36,Bushwick North,036 · Bushwick North,Brooklyn,Boro Zone,orta
+37,Bushwick South,037 · Bushwick South,Brooklyn,Boro Zone,orta
+38,Cambria Heights,038 · Cambria Heights,Queens,Boro Zone,orta
+39,Canarsie,039 · Canarsie,Brooklyn,Boro Zone,orta
+40,Carroll Gardens,040 · Carroll Gardens,Brooklyn,Boro Zone,orta
+41,Central Harlem,041 · Central Harlem,Manhattan,Boro Zone,orta
+42,Central Harlem North,042 · Central Harlem North,Manhattan,Boro Zone,orta
+43,Central Park,043 · Central Park,Manhattan,Yellow Zone,orta
+44,Charleston/Tottenville,044 · Charleston/Tottenville,Staten Island,Boro Zone,dusuk
+45,Chinatown,045 · Chinatown,Manhattan,Yellow Zone,orta
+46,City Island,046 · City Island,Bronx,Boro Zone,dusuk
+47,Claremont/Bathgate,047 · Claremont/Bathgate,Bronx,Boro Zone,orta
+48,Clinton East,048 · Clinton East,Manhattan,Yellow Zone,orta
+49,Clinton Hill,049 · Clinton Hill,Brooklyn,Boro Zone,orta
+50,Clinton West,050 · Clinton West,Manhattan,Yellow Zone,orta
+51,Co-Op City,051 · Co-Op City,Bronx,Boro Zone,orta
+52,Cobble Hill,052 · Cobble Hill,Brooklyn,Boro Zone,orta
+53,College Point,053 · College Point,Queens,Boro Zone,dusuk
+54,Columbia Street,054 · Columbia Street,Brooklyn,Boro Zone,dusuk
+55,Coney Island,055 · Coney Island,Brooklyn,Boro Zone,orta
+56,Corona,056 · Corona,Queens,Boro Zone,orta
+57,Corona,057 · Corona,Queens,Boro Zone,dusuk
+58,Country Club,058 · Country Club,Bronx,Boro Zone,dusuk
+59,Crotona Park,059 · Crotona Park,Bronx,Boro Zone,dusuk
+60,Crotona Park East,060 · Crotona Park East,Bronx,Boro Zone,orta
+61,Crown Heights North,061 · Crown Heights North,Brooklyn,Boro Zone,orta
+62,Crown Heights South,062 · Crown Heights South,Brooklyn,Boro Zone,orta
+63,Cypress Hills,063 · Cypress Hills,Brooklyn,Boro Zone,orta
+64,Douglaston,064 · Douglaston,Queens,Boro Zone,dusuk
+65,Downtown Brooklyn/MetroTech,065 · Downtown Brooklyn/MetroTech,Brooklyn,Boro Zone,orta
+66,DUMBO/Vinegar Hill,066 · DUMBO/Vinegar Hill,Brooklyn,Boro Zone,orta
+67,Dyker Heights,067 · Dyker Heights,Brooklyn,Boro Zone,dusuk
+68,East Chelsea,068 · East Chelsea,Manhattan,Yellow Zone,orta
+69,East Concourse/Concourse Village,069 · East Concourse/Concourse Village,Bronx,Boro Zone,orta
+70,East Elmhurst,070 · East Elmhurst,Queens,Boro Zone,orta
+71,East Flatbush/Farragut,071 · East Flatbush/Farragut,Brooklyn,Boro Zone,orta
+72,East Flatbush/Remsen Village,072 · East Flatbush/Remsen Village,Brooklyn,Boro Zone,orta
+73,East Flushing,073 · East Flushing,Queens,Boro Zone,dusuk
+74,East Harlem North,074 · East Harlem North,Manhattan,Boro Zone,orta
+75,East Harlem South,075 · East Harlem South,Manhattan,Boro Zone,orta
+76,East New York,076 · East New York,Brooklyn,Boro Zone,orta
+77,East New York/Pennsylvania Avenue,077 · East New York/Pennsylvania Avenue,Brooklyn,Boro Zone,orta
+78,East Tremont,078 · East Tremont,Bronx,Boro Zone,orta
+79,East Village,079 · East Village,Manhattan,Yellow Zone,orta
+80,East Williamsburg,080 · East Williamsburg,Brooklyn,Boro Zone,orta
+81,Eastchester,081 · Eastchester,Bronx,Boro Zone,orta
+82,Elmhurst,082 · Elmhurst,Queens,Boro Zone,orta
+83,Elmhurst/Maspeth,083 · Elmhurst/Maspeth,Queens,Boro Zone,orta
+84,Eltingville/Annadale/Prince's Bay,084 · Eltingville/Annadale/Prince's Bay,Staten Island,Boro Zone,dusuk
+85,Erasmus,085 · Erasmus,Brooklyn,Boro Zone,orta
+86,Far Rockaway,086 · Far Rockaway,Queens,Boro Zone,orta
+87,Financial District North,087 · Financial District North,Manhattan,Yellow Zone,orta
+88,Financial District South,088 · Financial District South,Manhattan,Yellow Zone,orta
+89,Flatbush/Ditmas Park,089 · Flatbush/Ditmas Park,Brooklyn,Boro Zone,orta
+90,Flatiron,090 · Flatiron,Manhattan,Yellow Zone,orta
+91,Flatlands,091 · Flatlands,Brooklyn,Boro Zone,orta
+92,Flushing,092 · Flushing,Queens,Boro Zone,orta
+93,Flushing Meadows-Corona Park,093 · Flushing Meadows-Corona Park,Queens,Boro Zone,orta
+94,Fordham South,094 · Fordham South,Bronx,Boro Zone,dusuk
+95,Forest Hills,095 · Forest Hills,Queens,Boro Zone,orta
+96,Forest Park/Highland Park,096 · Forest Park/Highland Park,Queens,Boro Zone,dusuk
+97,Fort Greene,097 · Fort Greene,Brooklyn,Boro Zone,orta
+98,Fresh Meadows,098 · Fresh Meadows,Queens,Boro Zone,dusuk
+99,Freshkills Park,099 · Freshkills Park,Staten Island,Boro Zone,dusuk
+100,Garment District,100 · Garment District,Manhattan,Yellow Zone,orta
+101,Glen Oaks,101 · Glen Oaks,Queens,Boro Zone,dusuk
+102,Glendale,102 · Glendale,Queens,Boro Zone,dusuk
+103,Governor's Island/Ellis Island/Liberty Island,103 · Governor's Island/Ellis Island/Liberty Island,Manhattan,Yellow Zone,dusuk
+104,Governor's Island/Ellis Island/Liberty Island,104 · Governor's Island/Ellis Island/Liberty Island,Manhattan,Yellow Zone,dusuk
+105,Governor's Island/Ellis Island/Liberty Island,105 · Governor's Island/Ellis Island/Liberty Island,Manhattan,Yellow Zone,dusuk
+106,Gowanus,106 · Gowanus,Brooklyn,Boro Zone,orta
+107,Gramercy,107 · Gramercy,Manhattan,Yellow Zone,orta
+108,Gravesend,108 · Gravesend,Brooklyn,Boro Zone,orta
+109,Great Kills,109 · Great Kills,Staten Island,Boro Zone,dusuk
+110,Great Kills Park,110 · Great Kills Park,Staten Island,Boro Zone,dusuk
+111,Green-Wood Cemetery,111 · Green-Wood Cemetery,Brooklyn,Boro Zone,dusuk
+112,Greenpoint,112 · Greenpoint,Brooklyn,Boro Zone,orta
+113,Greenwich Village North,113 · Greenwich Village North,Manhattan,Yellow Zone,orta
+114,Greenwich Village South,114 · Greenwich Village South,Manhattan,Yellow Zone,orta
+115,Grymes Hill/Clifton,115 · Grymes Hill/Clifton,Staten Island,Boro Zone,dusuk
+116,Hamilton Heights,116 · Hamilton Heights,Manhattan,Boro Zone,orta
+117,Hammels/Arverne,117 · Hammels/Arverne,Queens,Boro Zone,orta
+118,Heartland Village/Todt Hill,118 · Heartland Village/Todt Hill,Staten Island,Boro Zone,dusuk
+119,Highbridge,119 · Highbridge,Bronx,Boro Zone,orta
+120,Highbridge Park,120 · Highbridge Park,Manhattan,Boro Zone,dusuk
+121,Hillcrest/Pomonok,121 · Hillcrest/Pomonok,Queens,Boro Zone,orta
+122,Hollis,122 · Hollis,Queens,Boro Zone,dusuk
+123,Homecrest,123 · Homecrest,Brooklyn,Boro Zone,orta
+124,Howard Beach,124 · Howard Beach,Queens,Boro Zone,orta
+125,Hudson Sq,125 · Hudson Sq,Manhattan,Yellow Zone,orta
+126,Hunts Point,126 · Hunts Point,Bronx,Boro Zone,orta
+127,Inwood,127 · Inwood,Manhattan,Boro Zone,orta
+128,Inwood Hill Park,128 · Inwood Hill Park,Manhattan,Boro Zone,dusuk
+129,Jackson Heights,129 · Jackson Heights,Queens,Boro Zone,orta
+130,Jamaica,130 · Jamaica,Queens,Boro Zone,orta
+131,Jamaica Estates,131 · Jamaica Estates,Queens,Boro Zone,orta
+132,JFK Airport,132 · JFK Airport,Queens,Airports,ilk10
+133,Kensington,133 · Kensington,Brooklyn,Boro Zone,orta
+134,Kew Gardens,134 · Kew Gardens,Queens,Boro Zone,orta
+135,Kew Gardens Hills,135 · Kew Gardens Hills,Queens,Boro Zone,orta
+136,Kingsbridge Heights,136 · Kingsbridge Heights,Bronx,Boro Zone,orta
+137,Kips Bay,137 · Kips Bay,Manhattan,Yellow Zone,orta
+138,LaGuardia Airport,138 · LaGuardia Airport,Queens,Airports,ilk10
+139,Laurelton,139 · Laurelton,Queens,Boro Zone,orta
+140,Lenox Hill East,140 · Lenox Hill East,Manhattan,Yellow Zone,orta
+141,Lenox Hill West,141 · Lenox Hill West,Manhattan,Yellow Zone,orta
+142,Lincoln Square East,142 · Lincoln Square East,Manhattan,Yellow Zone,ilk10
+143,Lincoln Square West,143 · Lincoln Square West,Manhattan,Yellow Zone,orta
+144,Little Italy/NoLiTa,144 · Little Italy/NoLiTa,Manhattan,Yellow Zone,orta
+145,Long Island City/Hunters Point,145 · Long Island City/Hunters Point,Queens,Boro Zone,orta
+146,Long Island City/Queens Plaza,146 · Long Island City/Queens Plaza,Queens,Boro Zone,orta
+147,Longwood,147 · Longwood,Bronx,Boro Zone,dusuk
+148,Lower East Side,148 · Lower East Side,Manhattan,Yellow Zone,orta
+149,Madison,149 · Madison,Brooklyn,Boro Zone,orta
+150,Manhattan Beach,150 · Manhattan Beach,Brooklyn,Boro Zone,dusuk
+151,Manhattan Valley,151 · Manhattan Valley,Manhattan,Yellow Zone,orta
+152,Manhattanville,152 · Manhattanville,Manhattan,Boro Zone,orta
+153,Marble Hill,153 · Marble Hill,Manhattan,Boro Zone,dusuk
+154,Marine Park/Floyd Bennett Field,154 · Marine Park/Floyd Bennett Field,Brooklyn,Boro Zone,dusuk
+155,Marine Park/Mill Basin,155 · Marine Park/Mill Basin,Brooklyn,Boro Zone,orta
+156,Mariners Harbor,156 · Mariners Harbor,Staten Island,Boro Zone,dusuk
+157,Maspeth,157 · Maspeth,Queens,Boro Zone,orta
+158,Meatpacking/West Village West,158 · Meatpacking/West Village West,Manhattan,Yellow Zone,orta
+159,Melrose South,159 · Melrose South,Bronx,Boro Zone,orta
+160,Middle Village,160 · Middle Village,Queens,Boro Zone,dusuk
+161,Midtown Center,161 · Midtown Center,Manhattan,Yellow Zone,ilk10
+162,Midtown East,162 · Midtown East,Manhattan,Yellow Zone,ilk10
+163,Midtown North,163 · Midtown North,Manhattan,Yellow Zone,orta
+164,Midtown South,164 · Midtown South,Manhattan,Yellow Zone,orta
+165,Midwood,165 · Midwood,Brooklyn,Boro Zone,orta
+166,Morningside Heights,166 · Morningside Heights,Manhattan,Boro Zone,orta
+167,Morrisania/Melrose,167 · Morrisania/Melrose,Bronx,Boro Zone,orta
+168,Mott Haven/Port Morris,168 · Mott Haven/Port Morris,Bronx,Boro Zone,orta
+169,Mount Hope,169 · Mount Hope,Bronx,Boro Zone,orta
+170,Murray Hill,170 · Murray Hill,Manhattan,Yellow Zone,orta
+171,Murray Hill-Queens,171 · Murray Hill-Queens,Queens,Boro Zone,dusuk
+172,New Dorp/Midland Beach,172 · New Dorp/Midland Beach,Staten Island,Boro Zone,dusuk
+173,North Corona,173 · North Corona,Queens,Boro Zone,dusuk
+174,Norwood,174 · Norwood,Bronx,Boro Zone,orta
+175,Oakland Gardens,175 · Oakland Gardens,Queens,Boro Zone,dusuk
+176,Oakwood,176 · Oakwood,Staten Island,Boro Zone,dusuk
+177,Ocean Hill,177 · Ocean Hill,Brooklyn,Boro Zone,orta
+178,Ocean Parkway South,178 · Ocean Parkway South,Brooklyn,Boro Zone,dusuk
+179,Old Astoria,179 · Old Astoria,Queens,Boro Zone,orta
+180,Ozone Park,180 · Ozone Park,Queens,Boro Zone,orta
+181,Park Slope,181 · Park Slope,Brooklyn,Boro Zone,orta
+182,Parkchester,182 · Parkchester,Bronx,Boro Zone,orta
+183,Pelham Bay,183 · Pelham Bay,Bronx,Boro Zone,dusuk
+184,Pelham Bay Park,184 · Pelham Bay Park,Bronx,Boro Zone,dusuk
+185,Pelham Parkway,185 · Pelham Parkway,Bronx,Boro Zone,orta
+186,Penn Station/Madison Sq West,186 · Penn Station/Madison Sq West,Manhattan,Yellow Zone,ilk10
+187,Port Richmond,187 · Port Richmond,Staten Island,Boro Zone,dusuk
+188,Prospect-Lefferts Gardens,188 · Prospect-Lefferts Gardens,Brooklyn,Boro Zone,orta
+189,Prospect Heights,189 · Prospect Heights,Brooklyn,Boro Zone,orta
+190,Prospect Park,190 · Prospect Park,Brooklyn,Boro Zone,dusuk
+191,Queens Village,191 · Queens Village,Queens,Boro Zone,orta
+192,Queensboro Hill,192 · Queensboro Hill,Queens,Boro Zone,dusuk
+193,Queensbridge/Ravenswood,193 · Queensbridge/Ravenswood,Queens,Boro Zone,orta
+194,Randalls Island,194 · Randalls Island,Manhattan,Yellow Zone,orta
+195,Red Hook,195 · Red Hook,Brooklyn,Boro Zone,orta
+196,Rego Park,196 · Rego Park,Queens,Boro Zone,orta
+197,Richmond Hill,197 · Richmond Hill,Queens,Boro Zone,orta
+198,Ridgewood,198 · Ridgewood,Queens,Boro Zone,orta
+199,Rikers Island,199 · Rikers Island,Bronx,Boro Zone,dusuk
+200,Riverdale/North Riverdale/Fieldston,200 · Riverdale/North Riverdale/Fieldston,Bronx,Boro Zone,orta
+201,Rockaway Park,201 · Rockaway Park,Queens,Boro Zone,dusuk
+202,Roosevelt Island,202 · Roosevelt Island,Manhattan,Boro Zone,orta
+203,Rosedale,203 · Rosedale,Queens,Boro Zone,orta
+204,Rossville/Woodrow,204 · Rossville/Woodrow,Staten Island,Boro Zone,dusuk
+205,Saint Albans,205 · Saint Albans,Queens,Boro Zone,orta
+206,Saint George/New Brighton,206 · Saint George/New Brighton,Staten Island,Boro Zone,dusuk
+207,Saint Michaels Cemetery/Woodside,207 · Saint Michaels Cemetery/Woodside,Queens,Boro Zone,orta
+208,Schuylerville/Edgewater Park,208 · Schuylerville/Edgewater Park,Bronx,Boro Zone,orta
+209,Seaport,209 · Seaport,Manhattan,Yellow Zone,orta
+210,Sheepshead Bay,210 · Sheepshead Bay,Brooklyn,Boro Zone,orta
+211,SoHo,211 · SoHo,Manhattan,Yellow Zone,orta
+212,Soundview/Bruckner,212 · Soundview/Bruckner,Bronx,Boro Zone,orta
+213,Soundview/Castle Hill,213 · Soundview/Castle Hill,Bronx,Boro Zone,orta
+214,South Beach/Dongan Hills,214 · South Beach/Dongan Hills,Staten Island,Boro Zone,dusuk
+215,South Jamaica,215 · South Jamaica,Queens,Boro Zone,orta
+216,South Ozone Park,216 · South Ozone Park,Queens,Boro Zone,orta
+217,South Williamsburg,217 · South Williamsburg,Brooklyn,Boro Zone,orta
+218,Springfield Gardens North,218 · Springfield Gardens North,Queens,Boro Zone,orta
+219,Springfield Gardens South,219 · Springfield Gardens South,Queens,Boro Zone,orta
+220,Spuyten Duyvil/Kingsbridge,220 · Spuyten Duyvil/Kingsbridge,Bronx,Boro Zone,orta
+221,Stapleton,221 · Stapleton,Staten Island,Boro Zone,dusuk
+222,Starrett City,222 · Starrett City,Brooklyn,Boro Zone,orta
+223,Steinway,223 · Steinway,Queens,Boro Zone,orta
+224,Stuy Town/Peter Cooper Village,224 · Stuy Town/Peter Cooper Village,Manhattan,Yellow Zone,orta
+225,Stuyvesant Heights,225 · Stuyvesant Heights,Brooklyn,Boro Zone,orta
+226,Sunnyside,226 · Sunnyside,Queens,Boro Zone,orta
+227,Sunset Park East,227 · Sunset Park East,Brooklyn,Boro Zone,dusuk
+228,Sunset Park West,228 · Sunset Park West,Brooklyn,Boro Zone,orta
+229,Sutton Place/Turtle Bay North,229 · Sutton Place/Turtle Bay North,Manhattan,Yellow Zone,orta
+230,Times Sq/Theatre District,230 · Times Sq/Theatre District,Manhattan,Yellow Zone,ilk10
+231,TriBeCa/Civic Center,231 · TriBeCa/Civic Center,Manhattan,Yellow Zone,orta
+232,Two Bridges/Seward Park,232 · Two Bridges/Seward Park,Manhattan,Yellow Zone,orta
+233,UN/Turtle Bay South,233 · UN/Turtle Bay South,Manhattan,Yellow Zone,orta
+234,Union Sq,234 · Union Sq,Manhattan,Yellow Zone,orta
+235,University Heights/Morris Heights,235 · University Heights/Morris Heights,Bronx,Boro Zone,orta
+236,Upper East Side North,236 · Upper East Side North,Manhattan,Yellow Zone,ilk10
+237,Upper East Side South,237 · Upper East Side South,Manhattan,Yellow Zone,ilk10
+238,Upper West Side North,238 · Upper West Side North,Manhattan,Yellow Zone,orta
+239,Upper West Side South,239 · Upper West Side South,Manhattan,Yellow Zone,ilk10
+240,Van Cortlandt Park,240 · Van Cortlandt Park,Bronx,Boro Zone,dusuk
+241,Van Cortlandt Village,241 · Van Cortlandt Village,Bronx,Boro Zone,orta
+242,Van Nest/Morris Park,242 · Van Nest/Morris Park,Bronx,Boro Zone,orta
+243,Washington Heights North,243 · Washington Heights North,Manhattan,Boro Zone,orta
+244,Washington Heights South,244 · Washington Heights South,Manhattan,Boro Zone,orta
+245,West Brighton,245 · West Brighton,Staten Island,Boro Zone,dusuk
+246,West Chelsea/Hudson Yards,246 · West Chelsea/Hudson Yards,Manhattan,Yellow Zone,orta
+247,West Concourse,247 · West Concourse,Bronx,Boro Zone,orta
+248,West Farms/Bronx River,248 · West Farms/Bronx River,Bronx,Boro Zone,orta
+249,West Village,249 · West Village,Manhattan,Yellow Zone,orta
+250,Westchester Village/Unionport,250 · Westchester Village/Unionport,Bronx,Boro Zone,orta
+251,Westerleigh,251 · Westerleigh,Staten Island,Boro Zone,dusuk
+252,Whitestone,252 · Whitestone,Queens,Boro Zone,dusuk
+253,Willets Point,253 · Willets Point,Queens,Boro Zone,dusuk
+254,Williamsbridge/Olinville,254 · Williamsbridge/Olinville,Bronx,Boro Zone,orta
+255,Williamsburg (North Side),255 · Williamsburg (North Side),Brooklyn,Boro Zone,orta
+256,Williamsburg (South Side),256 · Williamsburg (South Side),Brooklyn,Boro Zone,orta
+257,Windsor Terrace,257 · Windsor Terrace,Brooklyn,Boro Zone,orta
+258,Woodhaven,258 · Woodhaven,Queens,Boro Zone,orta
+259,Woodlawn/Wakefield,259 · Woodlawn/Wakefield,Bronx,Boro Zone,orta
+260,Woodside,260 · Woodside,Queens,Boro Zone,orta
+261,World Trade Center,261 · World Trade Center,Manhattan,Yellow Zone,orta
+262,Yorkville East,262 · Yorkville East,Manhattan,Yellow Zone,orta
+263,Yorkville West,263 · Yorkville West,Manhattan,Yellow Zone,orta

@@ -1,0 +1,153 @@
+=== DOSYA === yellow_tripdata_2024-01.parquet · 50.0 MB · pandas 2.2.3
+=== BOYUT === (2964624, 19)
+bellek (MB): 535.9
+tam mükerrer satır: 0
+
+=== SÜTUNLAR VE TÜRLER ===
+VendorID                          int32
+tpep_pickup_datetime     datetime64[us]
+tpep_dropoff_datetime    datetime64[us]
+passenger_count                 float64
+trip_distance                   float64
+RatecodeID                      float64
+store_and_fwd_flag               object
+PULocationID                      int32
+DOLocationID                      int32
+payment_type                      int64
+fare_amount                     float64
+extra                           float64
+mta_tax                         float64
+tip_amount                      float64
+tolls_amount                    float64
+improvement_surcharge           float64
+total_amount                    float64
+congestion_surcharge            float64
+Airport_fee                     float64
+
+=== EKSİK DEĞERLER ===
+                        eksik  oran_%
+VendorID                    0   0.000
+tpep_pickup_datetime        0   0.000
+tpep_dropoff_datetime       0   0.000
+passenger_count        140162   4.728
+trip_distance               0   0.000
+RatecodeID             140162   4.728
+store_and_fwd_flag     140162   4.728
+PULocationID                0   0.000
+DOLocationID                0   0.000
+payment_type                0   0.000
+fare_amount                 0   0.000
+extra                       0   0.000
+mta_tax                     0   0.000
+tip_amount                  0   0.000
+tolls_amount                0   0.000
+improvement_surcharge       0   0.000
+total_amount                0   0.000
+congestion_surcharge   140162   4.728
+Airport_fee            140162   4.728
+
+=== SAYISAL ÖZET ===
+                           count    mean     std     min     25%     50%     75%        max
+VendorID               2964624.0    1.75    0.43    1.00    2.00    2.00    2.00       6.00
+passenger_count        2824462.0    1.34    0.85    0.00    1.00    1.00    1.00       9.00
+trip_distance          2964624.0    3.65  225.46    0.00    1.00    1.68    3.11  312722.30
+RatecodeID             2824462.0    2.07    9.82    1.00    1.00    1.00    1.00      99.00
+PULocationID           2964624.0  166.02   63.62    1.00  132.00  162.00  234.00     265.00
+DOLocationID           2964624.0  165.12   69.32    1.00  114.00  162.00  234.00     265.00
+payment_type           2964624.0    1.16    0.58    0.00    1.00    1.00    1.00       4.00
+fare_amount            2964624.0   18.18   18.95 -899.00    8.60   12.80   20.50    5000.00
+extra                  2964624.0    1.45    1.80   -7.50    0.00    1.00    2.50      14.25
+mta_tax                2964624.0    0.48    0.12   -0.50    0.50    0.50    0.50       4.00
+tip_amount             2964624.0    3.34    3.90  -80.00    1.00    2.70    4.12     428.00
+tolls_amount           2964624.0    0.53    2.13  -80.00    0.00    0.00    0.00     115.92
+improvement_surcharge  2964624.0    0.98    0.22   -1.00    1.00    1.00    1.00       1.00
+total_amount           2964624.0   26.80   23.39 -900.00   15.38   20.10   28.56    5000.00
+congestion_surcharge   2824462.0    2.26    0.82   -2.50    2.50    2.50    2.50       2.50
+Airport_fee            2824462.0    0.14    0.49   -1.75    0.00    0.00    0.00       1.75
+
+=== ZAMAN ===
+min: 2002-12-31 22:59:39 | max: 2024-02-01 00:01:15 | ay dışı biniş: 18
+tpep_pickup_datetime
+2023-12    10
+2009-01     3
+2024-02     3
+2002-12     2
+Freq: M
+
+=== BÖLGELER ===
+PULocationID benzersiz: 260 | DOLocationID benzersiz: 261 | lookup satırı: 265
+ LocationID Borough           Zone service_zone
+        264 Unknown            NaN          NaN
+        265     NaN Outside of NYC          NaN
+264/265 biniş: 12018 | 264/265 iniş: 28083
+ayda hiç binişi olmayan geçerli bölge (1–263): 5
+
+=== BÖLGE × SAAT (ham gruplama) ===
+gözlenen hücre: 77530 | tam ızgara: 260 × 744 = 193440 | kayıtsız hücre: 115910
+count    77530.00
+mean        38.24
+std         70.38
+min          1.00
+25%          1.00
+50%          4.00
+75%         42.00
+max        726.00
+
+=== TAM IZGARA (1–263 bölgeler, sıfırlar dahil) ===
+hücre: 195672 | biniş toplamı: 2952588 | sıfır hücre oranı (%): 61.1
+count    195672.00
+mean         15.09
+std          48.10
+min           0.00
+25%           0.00
+50%           0.00
+75%           2.00
+max         726.00
+en yoğun 10 bölgenin payı (%): 39.5
+ayda 100'den az binişli bölge: 71
+
+=== GÜNLÜK TOPLAM BİNİŞ (1–263 bölgeler) ===
+2024-01-01 Pzt     80620
+2024-01-02 Sal     75171
+2024-01-03 Çar     82049
+2024-01-04 Per    102451
+2024-01-05 Cum    102721
+2024-01-06 Cmt     96705
+2024-01-07 Paz     67221
+2024-01-08 Pzt     79705
+2024-01-09 Sal     93646
+2024-01-10 Çar     94678
+2024-01-11 Per    104570
+2024-01-12 Cum    103300
+2024-01-13 Cmt    104377
+2024-01-14 Paz     94046
+2024-01-15 Pzt     76673
+2024-01-16 Sal     92646
+2024-01-17 Çar    109770
+2024-01-18 Per    109889
+2024-01-19 Cum     95608
+2024-01-20 Cmt    108333
+2024-01-21 Paz     84144
+2024-01-22 Pzt     85264
+2024-01-23 Sal     99485
+2024-01-24 Çar    104790
+2024-01-25 Per    109880
+2024-01-26 Cum    105375
+2024-01-27 Cmt    110086
+2024-01-28 Paz     92473
+2024-01-29 Pzt     84250
+2024-01-30 Sal    100856
+2024-01-31 Çar    101806
+
+=== KAYIT KALİTESİ (ay içi) ===
+trip_distance <= 0: 60371 | trip_distance > 100 mil: 59
+fare_amount < 0: 37447 | total_amount < 0: 35503 | total_amount == 0: 416
+passenger_count 0 veya eksik: 171627
+süre <= 0 dk: 870 | süre > 180 dk: 1983
+payment_type dağılımı (kodların anlamı için TLC veri sözlüğüne bakın):
+payment_type
+0     140162
+1    2319036
+2     439185
+3      19595
+4      46628
