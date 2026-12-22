@@ -6,7 +6,7 @@
 
 > **v2.8 (11 Aralık):** grup Adım 7 (D-130 – D-139) ve Adım 8 (D-140 – D-143) kararlarını onayladı; 14 karar Tablo 1'e ve tam metinlere eklendi, toplam 83 karar. D-150'ye onayın test açılışından sonra geldiği, D-153'e seçimin "B" olduğu ve test sonrası bir gösterim kuralı olduğu yazıldı. Test açılış kaydına v9 defterindeki hücre sayacı kanıtı eklendi, saat aralığı 03:21–03:36 olarak düzeltildi. v12 yeniden üretim satırı Fatih'in koşusundan sonra doldurulacak.
 
-> **v2.7 (11 Aralık):** grup D-115 – D-129, D-144 ve D-150 – D-153'ü onayladı (D-153'te seçenek b). 20 karar Tablo 1'e ve tam metinlere eklendi; toplam 69 karar. Savunan D-95'teki iş bölümüne göre: modeller Fatih Kaya; sunum ağacı ve kurallar (D-124, D-144) ile değerlendirme (D-150 – D-153) Abdullah Sait Avcı. Aşağıdaki v2.6 notları geçmiş olarak duruyor.
+> **v2.7 (11 Aralık):** grup D-115 – D-129, D-144 ve D-150 – D-153'ü onayladı (D-153'te seçenek b). 20 karar Tablo 1'e ve tam metinlere eklendi; toplam 69 karar. Savunan D-95'teki iş bölümüne göre: modeller ve değerlendirme (D-150 – D-153) Fatih Kaya; sunum ağacı ve kurallar (D-124, D-144) Abdullah Sait Avcı. Aşağıdaki v2.6 notları geçmiş olarak duruyor.
 
 GİRDİLER: KararGunlugu_v2.9.md · k1_ana_defter_v12 çıktılı (11 Aralık 17:21) · adim6_ciktilar (v12) · adim8_ciktilar.zip · kum_dim.csv · kum_profil.csv · Fatih'in v11 koşu raporu (11 Aralık 16:28) · KararGunlugu_v2.7.md (11 Aralık) · Adim7_kararlar_rapor_devir.md (D-130 – D-139) · Adim8_anomali.py v1.0 (D-140 – D-143) · k1_ana_defter_v9_calismis.ipynb (test açılış kanıtı) · grup onayı (11 Aralık)
 
@@ -32,10 +32,10 @@ GİRDİLER: KararGunlugu_v2.9.md · k1_ana_defter_v12 çıktılı (11 Aralık 17
 | D-12 | Regresyon modelleri | AYRIŞMA | A | Budanmış regresyon ağacı + rastgele orman; süre kalırsa ölçekli kNN; ayarlar CV'de; zirvede az tahmin riski raporlanır. | Fatih Kaya |
 | D-13 | 5. adım: sınıfa dönüşüm (Ç6) | AYRIŞMA | Başka (gerekçede) | Bölge başına eğitimdeki 75. yüzdelik (en az 2 biniş) ile ikili sınıf; modeller aktif bölgelerde, düşük hacimlilerde tahmin “yoğun değil”; sınıf ağırlığı + CV'de F2'ye göre dondurulan karar eşiği; tabanlar hepsi çoğunluk ve kalıcılık. | Fatih Kaya |
 | D-14 | Açıklanabilir model ve kurallar | RİSKLİ UZLAŞI | A (iyileştirilmiş) | Budanmış karar ağacı; ana kurallar sınıflandırma ağacından; α ve derinlik CV'de; gerekirse sunum ağacı; eğitim/CV/test skorları yan yana; önem gruplara göre ve neden değildir. | Abdullah Sait Avcı |
-| D-15 | Değerlendirme ölçütleri | AYRIŞMA | A (iyileştirilmiş) | MAE (ana), RMSE, işaretli hata, R² yardımcı; MAPE yok; hacim katmanı ve bölge medyanı kırılımı; eğitim/CV/test yan yana. Sınıflandırmada matris, duyarlılık, kesinlik, F2 (ana), PR, ROC, MCC. | Abdullah Sait Avcı |
+| D-15 | Değerlendirme ölçütleri | AYRIŞMA | A (iyileştirilmiş) | MAE (ana), RMSE, işaretli hata, R² yardımcı; MAPE yok; hacim katmanı ve bölge medyanı kırılımı; eğitim/CV/test yan yana. Sınıflandırmada matris, duyarlılık, kesinlik, F2 (ana), PR, ROC, MCC. | Fatih Kaya |
 | D-16 | 4. adım: OLAP mı, birliktelik mi | RİSKLİ UZLAŞI | A (iyileştirilmiş) | OLAP küpü (birliktelik kuralı yok); yıldız şeması, olgu tanesi bölge × saat, ölçüler biniş sayısı ve toplam mesafe; iki ayrı bölge hiyerarşisi; beş OLAP işlemi. | Abdullah Sait Avcı |
-| D-17 | 7. adım: kümeleme tasarımı | AYRIŞMA | A (iyileştirilmiş) | Aktif bölgeler, eğitim penceresinden beş zaman dilimi payı, hafta sonu oranı, medyan mesafe, havalimanı payı; z-skoru + k-ortalamalar, dirsek ve siluet, kararlılık; etiket modele girmez. | Abdullah Sait Avcı |
-| D-18 | 8. adım: anomali tespiti | AYRIŞMA | A (iyileştirilmiş) | Uygulanır: şehir geneli saatlik toplamda artık = gerçek − geçen haftanın aynı saati; eşik eğitim artıklarından 1,5 × ÇAA, mutlak z > 3 kontrol; bulgular tatil takvimiyle karşılaştırılır, silinmez; 1–7 Ocak incelenemez, 8 ve 22 Ocak yankı günleri. | Abdullah Sait Avcı |
+| D-17 | 7. adım: kümeleme tasarımı | AYRIŞMA | A (iyileştirilmiş) | Aktif bölgeler, eğitim penceresinden beş zaman dilimi payı, hafta sonu oranı, medyan mesafe, havalimanı payı; z-skoru + k-ortalamalar, dirsek ve siluet, kararlılık; etiket modele girmez. | Fatih Kaya |
+| D-18 | 8. adım: anomali tespiti | AYRIŞMA | A (iyileştirilmiş) | Uygulanır: şehir geneli saatlik toplamda artık = gerçek − geçen haftanın aynı saati; eşik eğitim artıklarından 1,5 × ÇAA, mutlak z > 3 kontrol; bulgular tatil takvimiyle karşılaştırılır, silinmez; 1–7 Ocak incelenemez, 8 ve 22 Ocak yankı günleri. | Fatih Kaya |
 | D-19 | Aykırı (Adım 3) ↔ Anomali (Adım 8) | UZLAŞI | A ve B (ortak) | Adım 3 imkânsız kayıtları temizler; toplanmış seride zirveler silinmez, Adım 8'de bulgu olarak aranır. | Fatih Kaya |
 | D-20 | Eksik değer envanteri | UZLAŞI | A ve B (ortak) | Eksik satırlar silinmez, doldurulmaz; passenger_count = 0 ve RatecodeID = 99 NaN sayılır; payment_type = 0 ile örtüşme ölçülür. | Fatih Kaya |
 | D-21 | Ölçekleme, kodlama, log1p, kırpma | AYRIŞMA | A | Ağaç ve ormanda ölçekleme yok; kNN ve kümelemede z-skoru (yalnız eğitimden); log1p CV'de ham hedefle kıyaslanır; negatif tahmin 0'a çekilir. | Fatih Kaya |
@@ -82,25 +82,25 @@ GİRDİLER: KararGunlugu_v2.9.md · k1_ana_defter_v12 çıktılı (11 Aralık 17
 | D-127 | Permütasyon önemi | YENİ (Adım 5) | A (Adım 5 önerisi, 11 Aralık'ta onaylandı) | Süre nedeniyle yapılmadı; önem yalnız MDI ile ve sınırları yazılarak verilir. | Fatih Kaya |
 | D-128 | Q0,90 satırının τ'su | YENİ (Adım 5) | A (Adım 5 önerisi, 11 Aralık'ta onaylandı) | Q0,90 duyarlılık satırı kendi τ'suyla (0,55) yalnız CV'de raporlanır (CV F2 0,4486); test hücresi yoktur. | Fatih Kaya |
 | D-129 | Eğitim skorlarının satırları | YENİ (Adım 5) | A (Adım 5 önerisi, 11 Aralık'ta onaylandı) | SON ve CV eğitim skorları ortak satırlarda (DÖ-1) hesaplanır. | Fatih Kaya |
-| D-130 | Hafta sonu oranı ve 15 Ocak | YENİ (Adım 7) | A (Adım 7 önerisi, 11 Aralık'ta onaylandı) | Hafta sonu günlük ortalaması / hafta içi günlük ortalaması; 15 Ocak hesap dışı. | Abdullah Sait Avcı |
-| D-131 | Medyan mesafede uzun kayıtlar | YENİ (Adım 7) | A (Adım 7 önerisi, 11 Aralık'ta onaylandı) | 100 milden uzun kayıtlar hariç; 0 mil kayıtlar dahil (ana sürüm). | Abdullah Sait Avcı |
-| D-132 | k seçim kuralı | YENİ (Adım 7) | A (Adım 7 önerisi, 11 Aralık'ta onaylandı) | Siluet en yüksek k; farkı 0,02'den küçük adaylar arasından grup gerekçeyle seçebilir. | Abdullah Sait Avcı |
-| D-133 | "Ayrık segment yok" eşiği | YENİ (Adım 7) | A (Adım 7 önerisi, 11 Aralık'ta onaylandı) | Siluet < 0,25 → belirgin ayrık segment yok; 0,25–0,50 zayıf ayrılmış; ≥ 0,50 makul ayrılmış. | Abdullah Sait Avcı |
-| D-134 | Küme numaralandırma | YENİ (Adım 7) | A (Adım 7 önerisi, 11 Aralık'ta onaylandı) | Kümeler toplam binişe göre büyükten küçüğe 1, 2, … numaralanır. | Abdullah Sait Avcı |
-| D-135 | Küçük küme eşiği | YENİ (Adım 7) | A (Adım 7 önerisi, 11 Aralık'ta onaylandı) | 5 bölgeden az bölgeli küme işaretlenir ve bölge sayısıyla raporlanır. | Abdullah Sait Avcı |
-| D-136 | KMeans ayarları | YENİ (Adım 7) | A (Adım 7 önerisi, 11 Aralık'ta onaylandı) | k = 2–10; n_init = 10 (k-means++). | Abdullah Sait Avcı |
-| D-137 | Kararlılıkta farklı yöntem | YENİ (Adım 7) | A (Adım 7 önerisi, 11 Aralık'ta onaylandı) | Ward bağlantılı hiyerarşik kümeleme, aynı k ve aynı ölçekli veri; ARI ile karşılaştırma. | Abdullah Sait Avcı |
-| D-138 | Havalimanı duyarlılığı | YENİ (Adım 7) | A (Adım 7 önerisi, 11 Aralık'ta onaylandı) | Havalimanı bölgeleri çıkarılıp siluet yeniden hesaplanır; yalnız raporlanır, etiketleri değiştirmez. | Abdullah Sait Avcı |
+| D-130 | Hafta sonu oranı ve 15 Ocak | YENİ (Adım 7) | A (Adım 7 önerisi, 11 Aralık'ta onaylandı) | Hafta sonu günlük ortalaması / hafta içi günlük ortalaması; 15 Ocak hesap dışı. | Fatih Kaya |
+| D-131 | Medyan mesafede uzun kayıtlar | YENİ (Adım 7) | A (Adım 7 önerisi, 11 Aralık'ta onaylandı) | 100 milden uzun kayıtlar hariç; 0 mil kayıtlar dahil (ana sürüm). | Fatih Kaya |
+| D-132 | k seçim kuralı | YENİ (Adım 7) | A (Adım 7 önerisi, 11 Aralık'ta onaylandı) | Siluet en yüksek k; farkı 0,02'den küçük adaylar arasından grup gerekçeyle seçebilir. | Fatih Kaya |
+| D-133 | "Ayrık segment yok" eşiği | YENİ (Adım 7) | A (Adım 7 önerisi, 11 Aralık'ta onaylandı) | Siluet < 0,25 → belirgin ayrık segment yok; 0,25–0,50 zayıf ayrılmış; ≥ 0,50 makul ayrılmış. | Fatih Kaya |
+| D-134 | Küme numaralandırma | YENİ (Adım 7) | A (Adım 7 önerisi, 11 Aralık'ta onaylandı) | Kümeler toplam binişe göre büyükten küçüğe 1, 2, … numaralanır. | Fatih Kaya |
+| D-135 | Küçük küme eşiği | YENİ (Adım 7) | A (Adım 7 önerisi, 11 Aralık'ta onaylandı) | 5 bölgeden az bölgeli küme işaretlenir ve bölge sayısıyla raporlanır. | Fatih Kaya |
+| D-136 | KMeans ayarları | YENİ (Adım 7) | A (Adım 7 önerisi, 11 Aralık'ta onaylandı) | k = 2–10; n_init = 10 (k-means++). | Fatih Kaya |
+| D-137 | Kararlılıkta farklı yöntem | YENİ (Adım 7) | A (Adım 7 önerisi, 11 Aralık'ta onaylandı) | Ward bağlantılı hiyerarşik kümeleme, aynı k ve aynı ölçekli veri; ARI ile karşılaştırma. | Fatih Kaya |
+| D-138 | Havalimanı duyarlılığı | YENİ (Adım 7) | A (Adım 7 önerisi, 11 Aralık'ta onaylandı) | Havalimanı bölgeleri çıkarılıp siluet yeniden hesaplanır; yalnız raporlanır, etiketleri değiştirmez. | Fatih Kaya |
 | D-139 | Kümelerin Power BI'a eklenmesi | YENİ (Adım 7) | A (Adım 7 önerisi, 11 Aralık'ta onaylandı) | Power Query'de dim_bolge'ye birleştirme (sol dış, anahtar bolge). | Abdullah Sait Avcı |
-| D-140 | Anomalide olay kuralı | YENİ (Adım 8) | A (Adım 8 önerisi, 11 Aralık'ta onaylandı) | Aynı tarih + aynı yön + kesintisiz ardışık saatler = 1 olay; olay ve saat sayısı ayrı yazılır. | Abdullah Sait Avcı |
-| D-141 | "Hata mı, keşif mi" şablonu | YENİ (Adım 8) | A (Adım 8 önerisi, 11 Aralık'ta onaylandı) | Kesinti → hata adayı; tatil → keşif (takvim); yankı günü ya da bir hafta önce bilinen olay → yankı; hiçbiri → açıklanamadı, dış veri yok. | Abdullah Sait Avcı |
-| D-142 | Bölge düzeyi anomali | YENİ (Adım 8) | A (Adım 8 önerisi, 11 Aralık'ta onaylandı) | Yapılmadı, nedeni süre. | Abdullah Sait Avcı |
-| D-143 | Anomali bulgu kuralı | YENİ (Adım 8) | A (Adım 8 önerisi, 11 Aralık'ta onaylandı) | 1,5 × ÇAA veya |z| > 3 kuralını aşan saat bulgudur; iki bayrak ayrı sütunda; z'nin standart sapması örneklemden (ddof = 1). | Abdullah Sait Avcı |
+| D-140 | Anomalide olay kuralı | YENİ (Adım 8) | A (Adım 8 önerisi, 11 Aralık'ta onaylandı) | Aynı tarih + aynı yön + kesintisiz ardışık saatler = 1 olay; olay ve saat sayısı ayrı yazılır. | Fatih Kaya |
+| D-141 | "Hata mı, keşif mi" şablonu | YENİ (Adım 8) | A (Adım 8 önerisi, 11 Aralık'ta onaylandı) | Kesinti → hata adayı; tatil → keşif (takvim); yankı günü ya da bir hafta önce bilinen olay → yankı; hiçbiri → açıklanamadı, dış veri yok. | Fatih Kaya |
+| D-142 | Bölge düzeyi anomali | YENİ (Adım 8) | A (Adım 8 önerisi, 11 Aralık'ta onaylandı) | Yapılmadı, nedeni süre. | Fatih Kaya |
+| D-143 | Anomali bulgu kuralı | YENİ (Adım 8) | A (Adım 8 önerisi, 11 Aralık'ta onaylandı) | 1,5 × ÇAA veya |z| > 3 kuralını aşan saat bulgudur; iki bayrak ayrı sütunda; z'nin standart sapması örneklemden (ddof = 1). | Fatih Kaya |
 | D-144 | Kural seçimi (eski D-130) | YENİ (Adım 5) | A (Adım 5 önerisi, 11 Aralık'ta onaylandı) | Sunum ağacından 2 "yoğun" + 1 "yoğun değil" yaprak kuralı, kapsamaya göre; kural dili "yoğunluk uyarısı", ağırlıklı sınıf skoru, taban oran ve lift ile. Numara Adım 7–8 ile çakıştığı için D-130'dan taşındı. | Abdullah Sait Avcı |
-| D-150 | Birincil model | YENİ (Adım 6) | A (Adım 6 önerisi, 11 Aralık'ta onaylandı) | İki görevde de rastgele orman (reg_orman, sin_orman); test açılmadan 6.0'da donduruldu, test 11 Aralık'ta bu seçimle açıldı. Ağaç açıklanabilir karşılaştırma modeli ve betimsel D-26 satırı olarak kalır. | Abdullah Sait Avcı |
-| D-151 | D-25 sürümlerinde bölge listeleri | YENİ (Adım 6) | A (Adım 6 önerisi, 11 Aralık'ta onaylandı) | aktif_bolgeler, dusuk_hacim ve hacim_katmani ana sürümden sabit; kayma ayrıca raporlanır (sifir_mesafesiz'de 8 bölge). | Abdullah Sait Avcı |
-| D-152 | ROC/PR kapsamı | YENİ (Adım 6) | A (Adım 6 önerisi, 11 Aralık'ta onaylandı) | ROC/PR eğrileri, ROC-AUC ve AP yalnız aktif 191 bölgede; karışıklık matrisi ve F2 263 bölgede. | Abdullah Sait Avcı |
-| D-153 | Alt grup tablolarında 0 ve NaN | YENİ (Adım 6) | B (A6-02 denetim önerisi, 11 Aralık'ta onaylandı) | Seçenek (b): NaN yalnız payda 0 iken; pay 0 ve payda > 0 iken 0 (Power BI DIVIDE ile aynı); gerekçe neden_notu sütununda. | Abdullah Sait Avcı |
+| D-150 | Birincil model | YENİ (Adım 6) | A (Adım 6 önerisi, 11 Aralık'ta onaylandı) | İki görevde de rastgele orman (reg_orman, sin_orman); test açılmadan 6.0'da donduruldu, test 11 Aralık'ta bu seçimle açıldı. Ağaç açıklanabilir karşılaştırma modeli ve betimsel D-26 satırı olarak kalır. | Fatih Kaya |
+| D-151 | D-25 sürümlerinde bölge listeleri | YENİ (Adım 6) | A (Adım 6 önerisi, 11 Aralık'ta onaylandı) | aktif_bolgeler, dusuk_hacim ve hacim_katmani ana sürümden sabit; kayma ayrıca raporlanır (sifir_mesafesiz'de 8 bölge). | Fatih Kaya |
+| D-152 | ROC/PR kapsamı | YENİ (Adım 6) | A (Adım 6 önerisi, 11 Aralık'ta onaylandı) | ROC/PR eğrileri, ROC-AUC ve AP yalnız aktif 191 bölgede; karışıklık matrisi ve F2 263 bölgede. | Fatih Kaya |
+| D-153 | Alt grup tablolarında 0 ve NaN | YENİ (Adım 6) | B (A6-02 denetim önerisi, 11 Aralık'ta onaylandı) | Seçenek (b): NaN yalnız payda 0 iken; pay 0 ve payda > 0 iken 0 (Power BI DIVIDE ile aynı); gerekçe neden_notu sütununda. | Fatih Kaya |
 
 ## Grubun kararları — tam metin
 
@@ -269,7 +269,7 @@ Aşırı öğrenmeyi gizlememek için ağacın eğitim, çapraz doğrulama ve te
 
 ### D-15 · Değerlendirme ölçütleri
 
-**Seçimimiz:** A (iyileştirilmiş) · **Savunan:** Abdullah Sait Avcı
+**Seçimimiz:** A (iyileştirilmiş) · **Savunan:** Fatih Kaya
 
 Regresyonda ana ölçüt MAE, yardımcı ölçüt RMSE olacaktır. İkisi de hedefin birimi olan “biniş/saat” ile yazılır. MAE bir bölgenin bir saatinde ortalama kaç biniş şaşırdığımızı gösterir. RMSE büyük hataları daha çok cezalandırır. Bunlara ek olarak işaretli ortalama hata (tahmin − gerçek) raporlanacaktır. Bu ölçüt eksiyse model az tahmin ediyordur. Test haftası eğitimden %4,3 daha yoğun olduğu ve ağaç tabanlı modeller eğitimdeki en yüksek değerin üstüne çıkamadığı için bu yön bilgisi önemlidir. R² yalnızca bu ölçütlerin yanında verilecektir. Hücrelerin %61,1'inde gerçek değer sıfır olduğu ve sıfıra bölünemediği için yüzde hata (MAPE) kullanılmayacaktır.
 
@@ -299,7 +299,7 @@ Küp üzerinde beş işlem gösterilecektir:
 
 ### D-17 · Bölge kümelemesi
 
-**Seçimimiz:** A (iyileştirilmiş) · **Savunan:** Abdullah Sait Avcı
+**Seçimimiz:** A (iyileştirilmiş) · **Savunan:** Fatih Kaya
 
 Adım 7'de benzer talep profiline sahip bölgeleri gruplamak için bölge düzeyinde kümeleme yapılacaktır. Analiz birimi bölgedir. Yalnızca D-04'te aktif olarak belirlenen bölgeler kullanılacaktır, çünkü düşük hacimli bölgelerde (1–14 Ocak'ta saatte ortalama 0,13 binişin altı) saat payları çok az yolculuktan hesaplanır ve güvenilir değildir.
 
@@ -318,7 +318,7 @@ Her küme ham birimdeki ortalamalarıyla tek cümlede tarif edilecektir; örneğ
 
 ### D-18 · Anomali tespiti
 
-**Seçimimiz:** A (iyileştirilmiş) · **Savunan:** Abdullah Sait Avcı
+**Seçimimiz:** A (iyileştirilmiş) · **Savunan:** Fatih Kaya
 
 Verimiz 744 saatlik, düzenli günlük ve haftalık döngüsü olan bir zaman serisidir. Elimizde doğrulama için bir karşılık da vardır: D-10'da kullandığımız resmî tatil takvimi. Bu nedenle 8. adımda anomali tespiti uygulanacaktır.
 
@@ -507,7 +507,7 @@ Projemizde vermiş olduğumuz farklı kararların (öznitelik setleri, parametre
 
 Teslim paketi yönergede tanımlanan dört parçadan oluşacaktır: PDF rapor, Python defteri (.ipynb dosyası; Colab bağlantısı da verilir), Power BI dosyası (.pbix) ve 10 dakikalık sunum. Defter temiz bir oturumda baştan sona tek seferde çalışacak biçimde teslim edilecektir.
 
-Raporun sonunda iki not yer alacaktır. İlki iş bölümü notudur. Karar çizelgesindeki “Savunan” sütununa göre Fatih Kaya; tahmin anı, bölme, öznitelikler, veri temizliği ve modeller (Adım 1, 2, 3 ve 5'in model kısmı) ile ilgili kararları yürüttü. Abdullah Sait Avcı; açıklanabilir model, değerlendirme, OLAP, kümeleme, anomali, Power BI, etik, sınırlar ve teslim (Adım 4, 5'in kural kısmı, 6, 7, 8, 9 ve 10) ile ilgili kararları yürüttü. Sunumda her üye kendi bölümünü anlatacaktır.
+Raporun sonunda iki not yer alacaktır. İlki iş bölümü notudur. Karar çizelgesindeki “Savunan” sütununa göre Fatih Kaya; tahmin anı, bölme, öznitelikler, veri temizliği, modeller, değerlendirme, kümeleme ve anomali (Adım 1, 2, 3, 5'in model kısmı, 6, 7 ve 8) ile ilgili kararları yürüttü. Abdullah Sait Avcı; açıklanabilir model, OLAP, Power BI, etik, sınırlar ve teslim (Adım 4, 5'in kural kısmı, 9 ve 10) ile ilgili kararları yürüttü. Sunumda her üye kendi bölümünü anlatacaktır.
 
 İkinci not yapay zekâ beyanıdır. Hangi aşamada hangi aracın ne için kullanıldığı yazılacaktır: karar seçeneklerinin ve gerekçe taslaklarının hazırlanması, kararlar arası tutarlılık kontrolü, kodun yazılması ve çapraz denetim. Kararların grup tarafından verildiği ve yapay zekânın ürettiği kodun sızıntı açısından ayrıca kontrol edildiği belirtilecektir.
 
@@ -716,55 +716,55 @@ SON ve CV eğitim skorları ortak satırlarda (DÖ-1) hesaplanır.
 
 ### D-130 · Hafta sonu oranı ve 15 Ocak
 
-**Seçimimiz:** A (Adım 7 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Abdullah Sait Avcı
+**Seçimimiz:** A (Adım 7 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Fatih Kaya
 
 Hafta sonu oranı, hafta sonu günlerinin günlük ortalama binişinin hafta içi günlerinin günlük ortalamasına oranıdır (seçenek b). Pencerede 4 hafta sonu ve 13 hafta içi günü olduğu için binişlerin payını almak (a) bu oransızlığı her bölgeye taşır; (b) gün sayısından bağımsızdır ve "hafta sonu günü hafta içinin 1,2 katı" diye ham birimde okunur. 15 Ocak tatili ne hafta içi ne hafta sonu gibi davrandığı için hesap dışıdır (D-10).
 
 ### D-131 · Medyan mesafede uzun kayıtlar
 
-**Seçimimiz:** A (Adım 7 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Abdullah Sait Avcı
+**Seçimimiz:** A (Adım 7 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Fatih Kaya
 
 Bölgenin medyan yolculuk mesafesi hesaplanırken 100 milden uzun kayıtlar dışarıda bırakılır; D-25 bu kayıtların mesafesini toplam mesafeye almıyor, aynı kural tutarlılık için burada da uygulanır. 0 mil kayıtlar ana sürümde biniş sayıldığı için medyana girer.
 
 ### D-132 · k seçim kuralı
 
-**Seçimimiz:** A (Adım 7 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Abdullah Sait Avcı
+**Seçimimiz:** A (Adım 7 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Fatih Kaya
 
 Kod siluetin en yüksek olduğu k'yı seçer [H10-sunum · s.22]. Siluet farkı 0,02'den küçük k'lar aday olarak yazdırılır; grup dirsek ve yorumlanabilirlik gerekçesiyle bunlardan birini seçebilir, aday dışı seçim assert'le engellenir. 0,02, derste Pima örneğinde (k = 2 siluet 0,357, k = 3 0,345) yorumlanabilirlik için kabul edilen farktan türetilmiştir; derste sayı olarak geçmez [ders dışı].
 
 ### D-133 · "Ayrık segment yok" eşiği
 
-**Seçimimiz:** A (Adım 7 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Abdullah Sait Avcı
+**Seçimimiz:** A (Adım 7 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Fatih Kaya
 
 Ders siluet için sayısal eşik vermiyor; Pima'daki 0,357'yi "zayıf ayrılmış" diye niteliyor [H10-sunum · s.24]. 0,25 ve 0,50 sınırları literatürdeki yaygın yorumdur [ders dışı]. Siluet 0,25'in altındaysa raporda "bu veride belirgin ayrık segment yok" yazılır (Yönerge Adım 7).
 
 ### D-134 · Küme numaralandırma
 
-**Seçimimiz:** A (Adım 7 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Abdullah Sait Avcı
+**Seçimimiz:** A (Adım 7 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Fatih Kaya
 
 KMeans'in verdiği numaralar keyfîdir; toplam binişe göre sıralama her çalıştırmada aynı numarayı verir, Power BI ve rapor metni bozulmaz. Komşu k, ikinci tohum ve çapraz tablolarda aynı kural kullanılır.
 
 ### D-135 · Küçük küme eşiği
 
-**Seçimimiz:** A (Adım 7 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Abdullah Sait Avcı
+**Seçimimiz:** A (Adım 7 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Fatih Kaya
 
 Az bölgeli bir küme, konumu ve çevresinden farkıyla tek tek bölgeleri ele verebilir (Strava, H10-sunum s.26; D-23). Eşik yalnız işaretleme içindir, kümeyi silmez; 5 sayısı derste geçmez [ders dışı].
 
 ### D-136 · KMeans ayarları
 
-**Seçimimiz:** A (Adım 7 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Abdullah Sait Avcı
+**Seçimimiz:** A (Adım 7 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Fatih Kaya
 
 Tek başlatma yerel minimuma takılabilir; n_init bu riski azaltır [H10-sunum · s.12–14]. scikit-learn'ün yeni sürümlerinde varsayılan değiştiği için değer açıkça yazılır. 191 bölgede 10'dan büyük k küçük ve yorumlanamaz kümeler üretir.
 
 ### D-137 · Kararlılıkta farklı yöntem
 
-**Seçimimiz:** A (Adım 7 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Abdullah Sait Avcı
+**Seçimimiz:** A (Adım 7 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Fatih Kaya
 
 Yönerge kümelerin farklı yöntemlerde tekrar edip etmediğini soruyor. Ward hiyerarşik kümeleme H11 konusudur ve ders notu yoktur; ARI de derste yoktur [ders dışı]. Sunumda ARI "iki etiketlemenin ne kadar örtüştüğü; 1 aynı, 0 rastgele" diye açıklanır. k-medoids scikit-learn'de bulunmadığı için seçilmedi.
 
 ### D-138 · Havalimanı duyarlılığı
 
-**Seçimimiz:** A (Adım 7 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Abdullah Sait Avcı
+**Seçimimiz:** A (Adım 7 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Fatih Kaya
 
 Sentetik sınamada iki havalimanı bölgesi tek başına küme kurup siluet değerini yapay olarak yükseltti. Gerçek veride JFK (132) ve LaGuardia (138) aktif; siluet yüksek ama en küçük küme 2–3 bölgeyse "segment bulundu" denmez. Havalimanlarını kümelemeden tamamen çıkarmak D-17'yi değiştireceği için yalnız duyarlılık olarak yapılır.
 
@@ -776,25 +776,25 @@ D-22 "dim_bolge'ye küme sütunu eklenir" diyor; birleştirme yıldız şemasın
 
 ### D-140 · Anomalide olay kuralı
 
-**Seçimimiz:** A (Adım 8 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Abdullah Sait Avcı
+**Seçimimiz:** A (Adım 8 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Fatih Kaya
 
 Ardışık anomali saatleri aynı takvim günündeyse, aynı yöndeyse (yüksek/düşük) ve aralarında normal saat yoksa tek olay sayılır; arada tek normal saat varsa ayrı olaydır. Kural koda tek satırla dökülür; saat sayısı ayrıca raporlandığı için bilgi kaybolmaz.
 
 ### D-141 · "Hata mı, keşif mi" şablonu
 
-**Seçimimiz:** A (Adım 8 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Abdullah Sait Avcı
+**Seçimimiz:** A (Adım 8 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Fatih Kaya
 
 Her bulguya sırayla şu taslak yorum verilir: veri kesintisi listesinde ise "hata adayı"; tatil günündeyse "keşif (takvim)"; 8 ya da 22 Ocak'taysa ya da bir hafta önceki aynı saat de işaretliyse "yankı" (D-18); hiçbiri değilse "açıklanamadı, dış veri yok (D-26)". Yankı sınıfı, 22 Ocak gibi bulguların yanlışlıkla "açıklanamadı" sayılmasını önler. Son yorum metnini grup yazar; dış bir olay kaynaksız neden diye yazılmaz.
 
 ### D-142 · Bölge düzeyi anomali
 
-**Seçimimiz:** A (Adım 8 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Abdullah Sait Avcı
+**Seçimimiz:** A (Adım 8 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Fatih Kaya
 
 D-18 bölge düzeyini "süre kalırsa" koşuluna bağladı; yapılmaması kararla çelişmez. Yapılsaydı aynı yöntem aktif bölgelerin serilerine ayrı ayrı uygulanır, bölge sayısı kadar test yapıldığı için yanlış alarm sayısı da artardı [ders dışı].
 
 ### D-143 · Anomali bulgu kuralı
 
-**Seçimimiz:** A (Adım 8 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Abdullah Sait Avcı
+**Seçimimiz:** A (Adım 8 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Fatih Kaya
 
 D-18 ana kuralı 1,5 × ÇAA, kontrolü |z| > 3 olarak koydu. Bulgu tablosu ikisinden birini aşan saatleri içerir ve hangi kuralın işaretlediği ayrı sütunlarda görülür. z'nin ortalaması ve standart sapması 8–24 Ocak artıklarından, örneklem standart sapmasıyla (n − 1) hesaplanır (D-06'daki ss ile aynı).
 
@@ -806,25 +806,25 @@ Sunum ağacından 2 "yoğun" + 1 "yoğun değil" yaprak kuralı, kapsamaya göre
 
 ### D-150 · Birincil model
 
-**Seçimimiz:** A (Adım 6 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Abdullah Sait Avcı
+**Seçimimiz:** A (Adım 6 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Fatih Kaya
 
 İki görevde de rastgele orman (reg_orman, sin_orman); test açılmadan 6.0'da donduruldu, test 11 Aralık'ta bu seçimle açıldı. Ağaç açıklanabilir karşılaştırma modeli ve betimsel D-26 satırı olarak kalır. Grup onayı test açılışından sonra verildi; değer açılıştan önce kodda ve a6_ayar_izi'nde donmuştu (v9 6.0 çıktısı: "Birincil model (ONAY BEKLİYOR: D-150): {'reg': 'orman', 'sin': 'orman'}"), onay değeri değiştirmedi.
 
 ### D-151 · D-25 sürümlerinde bölge listeleri
 
-**Seçimimiz:** A (Adım 6 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Abdullah Sait Avcı
+**Seçimimiz:** A (Adım 6 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Fatih Kaya
 
 aktif_bolgeler, dusuk_hacim ve hacim_katmani ana sürümden sabit; kayma ayrıca raporlanır (sifir_mesafesiz'de 8 bölge).
 
 ### D-152 · ROC/PR kapsamı
 
-**Seçimimiz:** A (Adım 6 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Abdullah Sait Avcı
+**Seçimimiz:** A (Adım 6 önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Fatih Kaya
 
 ROC/PR eğrileri, ROC-AUC ve AP yalnız aktif 191 bölgede; karışıklık matrisi ve F2 263 bölgede.
 
 ### D-153 · Alt grup tablolarında 0 ve NaN
 
-**Seçimimiz:** B (A6-02 denetim önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Abdullah Sait Avcı
+**Seçimimiz:** B (A6-02 denetim önerisi, 11 Aralık'ta onaylandı) · **Savunan:** Fatih Kaya
 
 Seçenek (b): NaN yalnız payda 0 iken; pay 0 ve payda > 0 iken 0 (Power BI DIVIDE ile aynı); gerekçe neden_notu sütununda. Test açılışından sonra seçilen bir gösterim kuralıdır (v9'da (a) uygulanmıştı: pay ya da payda 0 → NaN); yalnız iki NaN hücresini 0 yapar, hiçbir model, ayar, τ ya da eşik değişmez.
 

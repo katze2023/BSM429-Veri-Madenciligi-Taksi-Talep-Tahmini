@@ -725,8 +725,8 @@ Her üye kendi yürüttüğü adımları anlatır [Yönerge · s.3]. Sunumda def
 | 2–3 | Veri, hedefin türetilmesi, temizlik, sızıntısız bölme | Fatih Kaya | ~2 dk |
 | 5 | Öznitelikler, modeller, ek denemeler | Fatih Kaya | ~2 dk |
 | 4 | OLAP küpü ve Power BI | Abdullah Sait Avcı | ~1 dk |
-| 5.10, 6 | Kurallar, taban karşılaştırması, D-26 hükmü, eşitlik | Abdullah Sait Avcı | ~2 dk |
-| 7–8 | Kümeler ve anomaliler | Abdullah Sait Avcı | ~1 dk |
+| 5.10, 6 | Kurallar, taban karşılaştırması, D-26 hükmü, eşitlik | Abdullah Sait Avcı (5.10) · Fatih Kaya (6) | ~2 dk |
+| 7–8 | Kümeler ve anomaliler | Fatih Kaya | ~1 dk |
 | 9–10 | Etik ve neye güvenmiyoruz | Abdullah Sait Avcı | ~1 dk |
 
 ### 10.2 Neye güvenmiyoruz (bütün proje)
@@ -779,7 +779,7 @@ Proje adımlarının yürütülmesi ve 10 dakikalık sunumda savunulması Karar 
 | Adım 4 · OLAP küpü ve yıldız şeması | Abdullah Sait Avcı | Abdullah Sait Avcı |
 | Adım 5 (model kısmı) · Öznitelikler, zaman sıralı bölme, regresyon ve sınıflandırma modelleri | Fatih Kaya | Fatih Kaya |
 | Adım 5 (kural kısmı) · Açıklanabilir model (sunum ağacı ve EĞER–İSE kuralları) | Abdullah Sait Avcı | Abdullah Sait Avcı |
-| Adım 6–8 · Değerlendirme, bölge kümelemesi ve anomali tespiti | Abdullah Sait Avcı | Abdullah Sait Avcı |
+| Adım 6–8 · Değerlendirme, bölge kümelemesi ve anomali tespiti | Fatih Kaya | Fatih Kaya |
 | Adım 9–10 · Etik, sınırlar, Power BI raporu ve teslim | Abdullah Sait Avcı | Abdullah Sait Avcı |
 
 ### Yapay zekâ kullanım beyanı
