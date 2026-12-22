@@ -3,11 +3,11 @@
 Sakarya Üniversitesi, Bilgisayar Mühendisliği Bölümü, **BSM 429 Veri Madenciliği** dersi için hazırlanmış dönem projesi.
 Proje kataloğundaki **k · Taksi talep tahmini** konusunun **k1 (Saatlik talep)** varyantıdır.
 
-**Grup:** Fatih Kaya · Abdullah Sait Avcı (Aralık 2026)
+**Grup:** Fatih Kaya ([@katze2023](https://github.com/katze2023)) · Abdullah Sait Avcı ([@AbdullahSaitAvci](https://github.com/AbdullahSaitAvci)) (Aralık 2026)
 
-> **Power BI raporu Abdullah Sait Avcı'nın emeğidir.** `powerbi/k1_powerbi_v1.pbix` dosyasındaki yıldız şeması,
-> DAX ölçüleri ve beş rapor sayfasının tamamını Abdullah kurdu. Projedeki ayrıntılı iş bölümü aşağıdaki
-> [İş bölümü](#iş-bölümü) bölümündedir.
+> **Power BI kısmının tamamı Abdullah Sait Avcı'nın emeğidir.** `powerbi/k1_powerbi_v1.pbix` dosyasındaki yıldız
+> şeması, DAX ölçüleri ve beş rapor sayfasının hepsini Abdullah kurdu. Kimin hangi adımları yaptığı aşağıdaki
+> [Kim neyi yaptı?](#kim-neyi-yaptı) bölümündedir.
 
 ---
 
@@ -125,9 +125,29 @@ Her klasörün içinde, o klasördeki dosyaları tek tek anlatan bir `README.md`
 Kullanılan başlıca kütüphaneler: `pandas`, `numpy`, `scikit-learn`, `imbalanced-learn`, `matplotlib`, `seaborn`
 (Colab'ın hazır ortamı yeterlidir). Power BI dosyasını açmak için Windows'ta **Power BI Desktop** gerekir.
 
-## İş bölümü
+## Kim neyi yaptı?
 
-Raporun "Kapanış Notları" bölümündeki iş bölümü (Karar Günlüğü D-95):
+Proje iki kişilik bir grup çalışmasıdır. Her adımı bir üye yürüttü ve sunumda da o adımı o üye anlattı.
+Kaynak: raporun "Kapanış Notları · İş bölümü" bölümü ve Karar Günlüğü D-95.
+
+### Fatih Kaya · [@katze2023](https://github.com/katze2023)
+
+- **Adım 1 · İş problemi:** tahmin anı, başarı ölçütleri ve kısıtlar
+- **Adım 2 · Veri anlayışı:** veri setinin incelenmesi ve hedefin (bölge × saat biniş sayısı) türetilmesi
+- **Adım 3 · Ön işleme:** veri temizliği, filtreler ve sızıntısız zaman sıralı bölme
+- **Adım 5 (model kısmı) · Modeller:** öznitelikler, regresyon ve sınıflandırma modelleri, ek denemeler
+
+### Abdullah Sait Avcı · [@AbdullahSaitAvci](https://github.com/AbdullahSaitAvci)
+
+- **Power BI (tamamı):** yıldız şeması, tablolar arası ilişkiler, hiyerarşiler, DAX ölçüleri, beş rapor sayfası
+  ve Power BI sayılarının Colab çıktılarıyla karşılaştırılması (44 sayının 44'ü aynı)
+- **Adım 4 · OLAP küpü:** küp tasarımı, yıldız şeması ve beş OLAP işlemi (roll-up, drill-down, slice, dice, pivot)
+- **Adım 5 (kural kısmı) · Açıklanabilir model:** sunum ağacı ve EĞER–İSE kuralları
+- **Adım 6 · Değerlendirme:** taban modellerle karşılaştırma, başarı hükmü (D-26) ve bölgesel eşitlik analizi
+- **Adım 7 · Kümeleme:** bölgelerin saatlik talep profillerine göre kümelenmesi
+- **Adım 8 · Anomali tespiti:** şehir geneli saatlik seride olağan dışı saatlerin bulunması
+- **Adım 9 · Etik ve mahremiyet:** düşük talepli bölgelerin durumu, öneriler ve mahremiyet
+- **Adım 10 · Sınırlar ve teslim:** projenin "neye güvenmiyoruz" bölümü ve teslim paketinin hazırlanması
 
 | Adım | Yürüten |
 |---|---|

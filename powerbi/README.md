@@ -1,6 +1,6 @@
 # powerbi/ · Power BI raporu
 
-> **Bu klasördeki Power BI raporunu Abdullah Sait Avcı hazırladı.** Yıldız şemasını, tablolar arası ilişkileri,
+> **Bu klasördeki Power BI çalışmasının tamamını Abdullah Sait Avcı ([@AbdullahSaitAvci](https://github.com/AbdullahSaitAvci)) yaptı.** Yıldız şemasını, tablolar arası ilişkileri,
 > hiyerarşileri, DAX ölçülerini ve beş rapor sayfasını o kurdu; Power BI sayılarının Colab çıktılarıyla
 > karşılaştırılmasını (44 sayının 44'ü aynı) da o yaptı.
 
